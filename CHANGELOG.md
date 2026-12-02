@@ -324,3 +324,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **2026-12-02 00:30:22**: perf(search_ext): align memory layout for cache locality
 - **2026-12-02 00:47:50**: perf(monotonic_queue): align memory layout for cache locality
 - **2026-12-02 00:54:01**: perf(skip_list): align memory layout for cache locality
+- **2026-12-02 01:00:21**: perf(monotonic_queue): align memory layout for cache locality
