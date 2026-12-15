@@ -120,3 +120,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **2026-12-10 00:44:20**: perf(fenwick): align memory layout for cache locality
 - **2026-12-12 03:09:42**: perf(skip_list): align memory layout for cache locality
 - **2026-12-13 01:56:02**: perf(skip_list): align memory layout for cache locality
+- **2026-12-15 07:30:41**: perf(monotonic_queue): align memory layout for cache locality
